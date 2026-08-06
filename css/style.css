@@ -21,7 +21,7 @@ hr{
     margin: 20px 0;
 }
 nav{
-    background-color: #fdfbfb;
+    background-color: #ce095b;
     padding: 10px;
     justify-content: center;
     gap: 26px;
@@ -37,5 +37,23 @@ nav a{
 nav a:hover{
     text-decoration: underline;
 }
-
+main{
+    margin:auto;
+    width: 90%;
+    margin-top: 30px;  
+}
+section{
+    margin-bottom:30px;
+    background-color: #08a7c0;
+    padding: 20px;
+    border-radius: 20px;
+}
+h2{
+    color: #a30a0a;
+    margin-bottom: 10px;  
+}
+p{
+    color:#7d09db;
+    margin-bottom: 10px;
+    
 }
